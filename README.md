@@ -47,7 +47,7 @@
 <hr>
 <h2>🗂️ Projects</h2>
 <ul>
-<li>📰 <b>[2026.07 – ] AI News Q&amp;A Service</b><br>
+<li>📰 <b>[2026.07 – 2026.12 ] AI News Q&amp;A Service</b><br>
 RAG-based news Q&amp;A with LangChain and FAISS<br><br></li>
 <li>🛩️ <b>[2025.12] KAI Special Award</b> at 2025 공군사관학교 미래 항공우주 학술대회<br>
 UAV real-time object detection with YOLOv8, benchmarking 6 image preprocessing methods<br><br></li>
